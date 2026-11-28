@@ -11,9 +11,9 @@ Course: EL2003 - Computer Organization and Assembly Language (Semester Project)
 
 | Name | Roll No. 
 |------|----------
-| `Usman Ahmad` | `<25F-0693>` 
-| `M Haris` | `<25F-0672>`
-| `M Omer Imran` | `<25F-0652>`
+| `Usman Ahmad` | `25F-0693` 
+| `M Haris` | `25F-0672`
+| `M Omer Imran` | `25F-0652`
 ---
 
 ## 2. Repository contents
