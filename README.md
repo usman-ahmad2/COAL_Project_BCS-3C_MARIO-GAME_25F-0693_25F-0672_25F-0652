@@ -170,7 +170,7 @@ The frame order in PLAYING follows Section 5.13: update Mario, update enemies, r
 
 ---
 
-## 11. Testing checklist (Section 7.7 of the manual)
+## 11. Testing checklist
 
 Tick each row after testing in DOSBox.
 
